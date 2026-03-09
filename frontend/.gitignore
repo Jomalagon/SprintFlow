@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.local
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Logs y archivos temporales
+test-output.log
+test-results.json
+inspect-dom.js
+inspect-dom.mjs
+
+.DS_Store
+*.sw?
